@@ -11,6 +11,7 @@
 <meta name="theme-color" content="#070A09">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Questrial&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Cormorant+Garamond:wght@600&display=swap">
 <style>
 /* Layout: a trading terminal at night — hero split (copy | Mariel half-human/half-robot), tape ticker, 5-mission rail, portfolio lab, evidence wall, two tickets, FAQ. Single deliberate dark theme. */
@@ -27,9 +28,9 @@
   --amber-dim:#FF9A3C1F;
   --loss:#F0525A;       /* losses, risk */
   --white:#FFFFFF;
-  --f-display:"Archivo", "Arial Narrow", Impact, sans-serif;
-  --f-body:"Manrope", "Segoe UI", system-ui, sans-serif;
-  --f-mono:"JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --f-display:"Century Gothic", CenturyGothic, "URW Gothic", "Questrial", AppleGothic, sans-serif;
+  --f-body:"Century Gothic", CenturyGothic, "URW Gothic", "Questrial", AppleGothic, sans-serif;
+  --f-mono:"Century Gothic", CenturyGothic, "URW Gothic", "Questrial", AppleGothic, sans-serif;
   --f-logo:"Cormorant Garamond", Georgia, "Times New Roman", serif;
   --r:14px;
 }
@@ -481,6 +482,7 @@ body.locked header,body.locked main,body.locked footer{filter:blur(10px);pointer
 .hub-card p{color:var(--muted);font-size:15px}
 .hub-card .hl{margin-top:auto;padding-top:10px;font:700 12px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--fg)}
 @media (max-width:860px){.hub-grid{grid-template-columns:1fr}}
+code,pre,kbd{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace}
 </style>
 </head>
 <body class="locked">
